@@ -1,0 +1,34 @@
+SYSTEM DESIGN DOCUMENT (SSDD) - BANKING APP
+=============================================
+
+1. AUTHENTICATION MODULE
+------------------------
+The authentication module handles user login, session management, and security challenges.
+
+1.1 LOGIN FLOW
+User provides Username and Password.
+System validates credentials against LDAP.
+If valid, System checks for Device Fingerprint.
+If new device, System triggers MFA (SMS/Email).
+Upon success, JWT token issued.
+
+1.2 RECOVERY FLOW
+Users can recover accounts via "Forgot Password".
+Requires verified email on file.
+Step 1: User enters Email.
+Step 2: System sends OTP.
+Step 3: User verifies OTP.
+Step 4: User resets password.
+
+2. API SPECIFICATIONS
+---------------------
+POST /api/v1/auth/login
+Body: { username, password, device_id }
+
+POST /api/v1/auth/forgot-password
+Body: { email }
+
+3. UI COMPONENTS
+----------------
+Login Screen: Username Input, Password Input, "Login" Button, "Forgot Password" Link.
+Reset Screen: OTP Input, New Password Input, "Submit" Button.

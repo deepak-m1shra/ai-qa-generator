@@ -1,0 +1,15 @@
+{
+    "ticket_id": "JIRA-101",
+    "summary": "Implement Forgot Password Flow",
+    "description": "As a user, I want to be able to reset my password if I forget it.\n\nAcceptance Criteria:\n1. 'Forgot Password' link should be visible on Login Page.\n2. Clicking link takes user to /recover page.\n3. User enters email.\n4. If email exists, show verify OTP screen.",
+    "links": [
+        {
+            "type": "design",
+            "url": "http://design-repo/forgot-pass",
+            "content": "Screen 1: Email Input field. Screen 2: OTP Input field (4 digits)."
+        }
+    ],
+    "related_docs": [
+        "SSDD Section 1.2"
+    ]
+}

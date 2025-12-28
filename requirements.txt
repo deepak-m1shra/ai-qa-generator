@@ -1,0 +1,9 @@
+langchain
+chromadb
+pytest
+behave
+openai
+tiktoken
+google-generativeai
+python-dotenv
+streamlit
